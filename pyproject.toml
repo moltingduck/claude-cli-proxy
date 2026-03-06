@@ -1,0 +1,20 @@
+[project]
+name = "claude-cli-proxy"
+version = "0.1.0"
+description = "OpenAI-compatible API proxy for the Claude CLI"
+readme = "README.md"
+authors = [
+    { name = "Cat Warrior", email = "cat@sekiro.meow" }
+]
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi",
+    "uvicorn[standard]",
+]
+
+[project.scripts]
+claude-proxy = "claude_cli_proxy.server:main"
+
+[build-system]
+requires = ["uv_build>=0.10.8,<0.11.0"]
+build-backend = "uv_build"
