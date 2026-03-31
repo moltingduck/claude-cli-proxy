@@ -8,6 +8,7 @@ WorkingDirectory=/home/theduckness/Projects/claude-cli-proxy
 ExecStart=/home/theduckness/.local/bin/uv run claude-proxy
 Environment=CLAUDE_PROXY_HOST=0.0.0.0
 Environment=CLAUDE_PROXY_PORT=8082
+Environment=PATH=/home/theduckness/.npm-global/bin:/home/theduckness/.bun/bin:/home/linuxbrew/.linuxbrew/bin:/home/linuxbrew/.linuxbrew/sbin:/home/theduckness/.local/bin:/usr/local/sbin:/usr/sbin:/sbin:/usr/local/bin:/usr/bin:/bin
 Restart=on-failure
 RestartSec=5
 StartLimitIntervalSec=60
